@@ -2,11 +2,30 @@ id: 28241889-7a01-44b8-883e-5a64e21fc781
 timeStarted: 2026-11-23T19:40:46.029Z
 timeEdited: 2026-11-23T19:45:01.443Z
 justification: >-
-  Reversion of RSA changes to Clarke 1880 (RGS) ellipsoid. M. Craymer, ISOGR
-  Control Body Chair.
+  Reversion of RSA changes to Clarke 1880 (RGS) ellipsoid. Submitted by M.
+  Craymer, ISOGR Control Body Chair.
 submittingStakeholderGitServerUsername: maccraymer
 items:
   /ellipsoid/fa0e6d36-3cd5-4ad2-a914-d2951597fb0f.yaml:
     type: clarification
-state: draft
+state: proposed
 registerVersion: 2b0803ca-a5ce-4310-ba08-47fa59a9ecf9
+timeProposed: 2026-12-18T18:54:49.619Z
+pastTransitions:
+  - label: Propose
+    timestamp: 2026-12-18T18:54:49.619Z
+    fromState: draft
+    toState: proposed
+    stakeholder:
+      roles:
+        - owner
+        - manager
+      name: Michael Craymer
+      gitServerUsername: maccraymer
+      contacts:
+        - label: email
+          value: paneron@craymer.com
+    input:
+      justification: >-
+        Reversion of RSA changes to Clarke 1880 (RGS) ellipsoid. Submitted by M.
+        Craymer, ISOGR Control Body Chair.
