@@ -1,0 +1,96 @@
+id: 5682fc37-1bd3-49fe-b9f8-16eb93d56706
+data:
+  identifier: 1416
+  name: Mariana Terrestrial Reference Frame of 2022 epoch 2020.0
+  aliases:
+    - MATRF2022
+    - MATRF2022e2020
+    - MATRF2022 epoch 2020.0
+  informationSources:
+    - title: 'New Datums: Replacing NAVD 88 and NAD 83'
+      publicationDate: ''
+      revisionDate: '2026'
+      edition: ''
+      author: National Geodetic Survey
+      seriesName: ''
+      seriesIssueID: ''
+      seriesPage: ''
+      otherDetails: Website
+      uri: https://geodesy.noaa.gov/datums/newdatums/ (accessed 2026-12-18)
+      publisher: >-
+        National Geodetic Survey, National Oceanic and Atmospheric
+        Administration, U.S. Department of Commerce
+    - title: >-
+        Blueprint for the Modernized NSRS, Part 1: Geometric Coordinates and
+        Terrestrial Reference Frames
+      publicationDate: ''
+      revisionDate: 2021-04
+      edition: ''
+      author: National Geodetic Survey
+      seriesName: NOAA Technical Report
+      seriesIssueID: NOS NGS 62
+      seriesPage: ''
+      otherDetails: ''
+      uri: https://beta.ngs.noaa.gov/new-datums/policy.html (accessed 2026-12-18)
+      publisher: >-
+        National Geodetic Survey, National Oceanic and Atmospheric
+        Administration, U.S. Department of Commerce
+    - title: NATRF2022
+      publicationDate: ''
+      revisionDate: '2025-06-11'
+      edition: ''
+      author: Canadian Geodetic Reference System Committee
+      seriesName: ''
+      seriesIssueID: ''
+      seriesPage: ''
+      otherDetails: Website
+      uri: https://cgrsc.ca/natrf-2022-landing-page/ (accessed 2026-12-18)
+      publisher: Canadian Geodetic Reference System Committee
+    - title: Canadian Spatial Reference System (CSRS) modernization
+      publicationDate: ''
+      revisionDate: '2026-02-10'
+      edition: ''
+      author: Canadian Geodetic Survey
+      seriesName: ''
+      seriesIssueID: ''
+      seriesPage: ''
+      otherDetails: Web page
+      uri: >-
+        https://natural-resources.canada.ca/science-data/science-research/geomatics/geodetic-reference-systems/canadian-spatial-reference-system-csrs-modernization
+        (accessed 2026-12-18)
+      publisher: Natural Resources Canada
+    - title: BETA Products
+      publicationDate: ''
+      revisionDate: '2026'
+      edition: ''
+      author: National Geodetic Survey
+      seriesName: ''
+      seriesIssueID: ''
+      seriesPage: ''
+      otherDetails: >-
+        Temporary BETA Products website. To be replace with official website
+        when made public.
+      uri: https://beta.ngs.noaa.gov/ (accessed 2026-12-18)
+      publisher: >-
+        National Geodetic Survey, National Oceanic and Atmospheric
+        Administration, U.S. Department of Commerce
+  remarks: >-
+    MATRF2022e2020 is expected to be updated annually by adding additional data
+    and any new deformation modelling, while maintaining alignment to
+    ITRF2020/IGS20 and its updates at epoch 2020.0. Coordinates, velocities and
+    motions of the stations used for alignment are affected little by the
+    updates unless noted otherwise.
+  scope: Spatial positioning
+  originDescription: >-
+    Static "snapshot" of dynamic, plate-fixed MATRF2022e2020 reference frame at
+    epoch 2020.0. Aligned to ITRF2020/IGS20 at epoch 2020.0 and fixed to the
+    Mariana tectonic plate using three Euler pole geocentric Cartesian rotation
+    rates. MATRF2022e2020 is considered equivalent to ITRF2020/IGS20 at epoch
+    2020.0.
+  releaseDate: '2027'
+  extentRef: bb9ee4de-b7fd-4ac5-853b-e4f5f0dc76b3
+  coordinateReferenceEpoch: '2020'
+  ellipsoid: 5bf14a16-f444-4105-a50d-ea006ba854b8
+  primeMeridian: cbc22008-33fd-4e8e-9663-a36306adf105
+status: valid
+dateAccepted: 2026-12-18T18:19:40.909Z

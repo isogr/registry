@@ -1,0 +1,63 @@
+id: 53520fbd-b201-497f-8ff1-c70478928a11
+data:
+  identifier: 1422
+  name: CATRF2022e2020 - LatLonEHt
+  aliases:
+    - Caribbean Terrestrial Reference Frame of 2022
+    - CATRF2022 epoch 2020.0
+    - CATRF2022
+  informationSources:
+    - title: 'New Datums: Replacing NAVD 88 and NAD 83'
+      publicationDate: ''
+      revisionDate: '2026'
+      edition: ''
+      author: National Geodetic Survey
+      seriesName: ''
+      seriesIssueID: ''
+      seriesPage: ''
+      otherDetails: Website
+      uri: https://geodesy.noaa.gov/datums/newdatums/ (accessed 2026-12-18)
+      publisher: >-
+        National Geodetic Survey, National Oceanic and Atmospheric
+        Administration, U.S. Department of Commerce
+    - title: >-
+        Blueprint for the Modernized NSRS, Part 1: Geometric Coordinates and
+        Terrestrial Reference Frames
+      publicationDate: ''
+      revisionDate: 2021-04
+      edition: ''
+      author: National Geodetic Survey
+      seriesName: NOAA Technical Report
+      seriesIssueID: NOS NGS 62
+      seriesPage: ''
+      otherDetails: ''
+      uri: https://beta.ngs.noaa.gov/new-datums/policy.html (accessed 2026-12-18)
+      publisher: >-
+        National Geodetic Survey, National Oceanic and Atmospheric
+        Administration, U.S. Department of Commerce
+    - title: BETA Products
+      publicationDate: ''
+      revisionDate: '2026'
+      edition: ''
+      author: National Geodetic Survey
+      seriesName: ''
+      seriesIssueID: ''
+      seriesPage: ''
+      otherDetails: >-
+        Temporary BETA Products website. To be replace with official website
+        when made public.
+      uri: https://beta.ngs.noaa.gov/ (accessed 2026-12-18)
+      publisher: >-
+        National Geodetic Survey, National Oceanic and Atmospheric
+        Administration, U.S. Department of Commerce
+  remarks: ''
+  scope: Spatial positioning
+  coordinateSystem:
+    classID: coordinate-sys--ellipsoidal
+    itemID: c3c232d6-8e8b-4574-b6a8-85915d532cd5
+  baseCRS: null
+  operation: null
+  extentRef: c3fbcc1a-5b4f-44bf-8b63-7e9a647d8f8e
+  datum: 2eacf58e-e9c2-497b-a2e6-8984938073c3
+status: valid
+dateAccepted: 2026-12-18T18:19:40.909Z

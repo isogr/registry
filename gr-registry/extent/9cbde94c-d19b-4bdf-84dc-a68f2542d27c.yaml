@@ -1,0 +1,19 @@
+id: 9cbde94c-d19b-4bdf-84dc-a68f2542d27c
+data:
+  identifier: 1413
+  name: Pacific - American Samoa, USA - Hawaii, US outlying islands
+  aliases: []
+  informationSources: []
+  remarks: ''
+  extent:
+    name: >-
+      American Samoa. United States (USA) - Hawaii. United States Minor Outlying
+      Islands - Pacific territories (Baker Island, Howland Island, Jarvis
+      Island, Johnston Atoll, Kingman Reef, Midway Islands, Palmyra Atoll, Wake
+      Island). All onshore and offshore. Extent crosses 180° meridian.
+    s: '-17.56'
+    w: '163.07'
+    'n': '31.8'
+    e: '-151.27'
+status: valid
+dateAccepted: 2026-12-18T18:19:40.909Z

@@ -1,0 +1,17 @@
+id: c3fbcc1a-5b4f-44bf-8b63-7e9a647d8f8e
+data:
+  identifier: 1411
+  name: Caribbean - Puerto Rico, Virgin Islands (US)
+  aliases: []
+  informationSources: []
+  remarks: ''
+  extent:
+    name: >-
+      Puerto Rico - onshore and offshore. Virgin Islands (US) - onshore and
+      offshore.
+    s: '14.92'
+    w: '-68.49'
+    'n': '21.86'
+    e: '-63.88'
+status: valid
+dateAccepted: 2026-12-18T18:19:40.909Z
