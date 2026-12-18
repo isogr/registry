@@ -3,8 +3,11 @@ registerVersion: ''
 id: be91f9f6-28f5-43f4-894e-6f5edba6cc65
 timeStarted: '2026-12-18T18:14:18.031Z'
 timeEdited: '2026-12-18T18:14:18.031Z'
-state: draft
-justification: imported from converter
+state: proposed
+justification: >-
+  New reference frames for North America and US territories. Submitted by M.
+  Craymer, Canadian Geodetic Survey & Michael Dennis, U.S. National Geodetic
+  Survey.
 items:
   /extent/75f3dc31-6ede-469c-854e-8dbdd2c33534.yaml:
     type: addition
@@ -58,3 +61,23 @@ items:
     type: addition
   /coordinate-ops--transformation/7efe3902-415f-401c-b5b7-7de664a0281a.yaml:
     type: addition
+timeProposed: 2026-12-18T18:17:53.284Z
+pastTransitions:
+  - label: Propose
+    timestamp: 2026-12-18T18:17:53.284Z
+    fromState: draft
+    toState: proposed
+    stakeholder:
+      roles:
+        - owner
+        - manager
+      name: Michael Craymer
+      gitServerUsername: maccraymer
+      contacts:
+        - label: email
+          value: paneron@craymer.com
+    input:
+      justification: >-
+        New reference frames for North America and US territories. Submitted by
+        M. Craymer, Canadian Geodetic Survey & Michael Dennis, U.S. National
+        Geodetic Survey.
