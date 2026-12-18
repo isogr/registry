@@ -8,7 +8,7 @@ submittingStakeholderGitServerUsername: maccraymer
 items:
   /ellipsoid/fa0e6d36-3cd5-4ad2-a914-d2951597fb0f.yaml:
     type: clarification
-state: proposed
+state: pending-control-body-review
 registerVersion: 2b0803ca-a5ce-4310-ba08-47fa59a9ecf9
 timeProposed: 2026-12-18T18:54:49.619Z
 pastTransitions:
@@ -29,3 +29,19 @@ pastTransitions:
       justification: >-
         Reversion of RSA changes to Clarke 1880 (RGS) ellipsoid. Submitted by M.
         Craymer, ISOGR Control Body Chair.
+  - label: Submit for control body review
+    timestamp: 2026-12-18T18:55:32.449Z
+    fromState: proposed
+    toState: pending-control-body-review
+    stakeholder:
+      roles:
+        - owner
+        - manager
+      name: Michael Craymer
+      gitServerUsername: maccraymer
+      contacts:
+        - label: email
+          value: paneron@craymer.com
+    input:
+      registerManagerNotes: Accepted for Control Body review.
+registerManagerNotes: Accepted for Control Body review.
