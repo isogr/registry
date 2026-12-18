@@ -1,0 +1,60 @@
+submittingStakeholderGitServerUsername: maccraymer
+registerVersion: ''
+id: be91f9f6-28f5-43f4-894e-6f5edba6cc65
+timeStarted: '2026-12-18T18:14:18.031Z'
+timeEdited: '2026-12-18T18:14:18.031Z'
+state: draft
+justification: imported from converter
+items:
+  /extent/75f3dc31-6ede-469c-854e-8dbdd2c33534.yaml:
+    type: addition
+  /extent/b8698fd5-5fdd-4c06-b065-f5efaf82c691.yaml:
+    type: addition
+  /extent/c3fbcc1a-5b4f-44bf-8b63-7e9a647d8f8e.yaml:
+    type: addition
+  /extent/bb9ee4de-b7fd-4ac5-853b-e4f5f0dc76b3.yaml:
+    type: addition
+  /extent/9cbde94c-d19b-4bdf-84dc-a68f2542d27c.yaml:
+    type: addition
+  /datums--geodetic/3b938d09-bd21-4779-a103-42f52f3a124d.yaml:
+    type: addition
+  /datums--geodetic/2eacf58e-e9c2-497b-a2e6-8984938073c3.yaml:
+    type: addition
+  /datums--geodetic/5682fc37-1bd3-49fe-b9f8-16eb93d56706.yaml:
+    type: addition
+  /datums--geodetic/cfca8700-425d-4941-b907-1cf365fb1801.yaml:
+    type: addition
+  /crs--geodetic/01530328-2b73-4cb7-be91-f483413d4efd.yaml:
+    type: addition
+  /crs--geodetic/5be8fec0-7e78-4dc1-befa-ecc651280d70.yaml:
+    type: addition
+  /crs--geodetic/58881ab1-0abe-4b9c-9b50-d2553a8b516a.yaml:
+    type: addition
+  /crs--geodetic/b0ecb480-477d-464a-abe2-3f3d5488db58.yaml:
+    type: addition
+  /crs--geodetic/53520fbd-b201-497f-8ff1-c70478928a11.yaml:
+    type: addition
+  /crs--geodetic/0a0ebfee-a475-4e43-b145-64e1eceffbad.yaml:
+    type: addition
+  /crs--geodetic/cb733185-9ab6-47ec-9b91-204ff8e04160.yaml:
+    type: addition
+  /crs--geodetic/960cec63-0c06-4baa-be66-14473639ffe6.yaml:
+    type: addition
+  /crs--geodetic/6a6fd84b-4a6b-421e-9b25-6e0b1549991a.yaml:
+    type: addition
+  /crs--geodetic/f816bc5d-df5d-459a-b081-96531c17874f.yaml:
+    type: addition
+  /crs--geodetic/3a95b433-fb70-4e60-b07c-c2c4a11b8ea8.yaml:
+    type: addition
+  /crs--geodetic/0a1aeff5-6264-4dd7-b5be-f2fc28b12c78.yaml:
+    type: addition
+  /coordinate-ops--transformation/11deaf2f-9880-42f3-b00b-08ae12b982f1.yaml:
+    type: addition
+  /coordinate-ops--transformation/cb41c388-b0b5-4e8f-8b8a-2c6c68a5287a.yaml:
+    type: addition
+  /coordinate-ops--transformation/07f517cb-7199-4e45-a101-f364a5f6e3cb.yaml:
+    type: addition
+  /coordinate-ops--transformation/7133712d-424f-4cc7-bad5-897cc57c8771.yaml:
+    type: addition
+  /coordinate-ops--transformation/7efe3902-415f-401c-b5b7-7de664a0281a.yaml:
+    type: addition

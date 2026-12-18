@@ -1,0 +1,17 @@
+id: b8698fd5-5fdd-4c06-b065-f5efaf82c691
+data:
+  identifier: -2
+  name: USA - Alaska, CONUS
+  aliases: []
+  informationSources: []
+  remarks: ''
+  extent:
+    name: >-
+      United States (USA) - onshore and offshore: Alaska and conterminous
+      (contiguous) lower 48 states (CONUS). Extent crosses 180° meridian.
+    s: '23.81'
+    w: '167.65'
+    'n': '74.71'
+    e: '-65.69'
+dateAccepted: '2026-12-18T18:14:18.031Z'
+status: valid

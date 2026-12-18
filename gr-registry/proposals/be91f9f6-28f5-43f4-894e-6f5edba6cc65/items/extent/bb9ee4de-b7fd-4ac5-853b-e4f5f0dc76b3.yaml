@@ -1,0 +1,17 @@
+id: bb9ee4de-b7fd-4ac5-853b-e4f5f0dc76b3
+data:
+  identifier: -4
+  name: Pacific - Guam, Northern Mariana Islands
+  aliases: []
+  informationSources: []
+  remarks: ''
+  extent:
+    name: >-
+      Guam - onshore and offshore. Northern Mariana Islands - onshore and
+      offshore.
+    s: '10.95'
+    w: '141.19'
+    'n': '23.9'
+    e: '149.55'
+dateAccepted: '2026-12-18T18:14:18.031Z'
+status: valid

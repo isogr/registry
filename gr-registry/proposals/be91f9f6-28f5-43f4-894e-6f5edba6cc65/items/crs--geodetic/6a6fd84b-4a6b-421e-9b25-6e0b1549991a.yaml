@@ -1,0 +1,63 @@
+id: 6a6fd84b-4a6b-421e-9b25-6e0b1549991a
+data:
+  identifier: -18
+  name: MATRF2022e2020 - LatLon
+  aliases:
+    - Mariana Terrestrial Reference Frame of 2022
+    - MATRF2022 epoch 2020.0
+    - MATRF2022
+  informationSources:
+    - title: 'New Datums: Replacing NAVD 88 and NAD 83'
+      publicationDate: ''
+      revisionDate: '2026'
+      edition: ''
+      author: National Geodetic Survey
+      seriesName: ''
+      seriesIssueID: ''
+      seriesPage: ''
+      otherDetails: Website
+      uri: https://geodesy.noaa.gov/datums/newdatums/ (accessed 2026-12-18)
+      publisher: >-
+        National Geodetic Survey, National Oceanic and Atmospheric
+        Administration, U.S. Department of Commerce
+    - title: >-
+        Blueprint for the Modernized NSRS, Part 1: Geometric Coordinates and
+        Terrestrial Reference Frames
+      publicationDate: ''
+      revisionDate: 2021-04
+      edition: ''
+      author: National Geodetic Survey
+      seriesName: NOAA Technical Report
+      seriesIssueID: NOS NGS 62
+      seriesPage: ''
+      otherDetails: ''
+      uri: https://beta.ngs.noaa.gov/new-datums/policy.html (accessed 2026-12-18)
+      publisher: >-
+        National Geodetic Survey, National Oceanic and Atmospheric
+        Administration, U.S. Department of Commerce
+    - title: BETA Products
+      publicationDate: ''
+      revisionDate: '2026'
+      edition: ''
+      author: National Geodetic Survey
+      seriesName: ''
+      seriesIssueID: ''
+      seriesPage: ''
+      otherDetails: >-
+        Temporary BETA Products website. To be replace with official website
+        when made public.
+      uri: https://beta.ngs.noaa.gov/ (accessed 2026-12-18)
+      publisher: >-
+        National Geodetic Survey, National Oceanic and Atmospheric
+        Administration, U.S. Department of Commerce
+  remarks: ''
+  scope: Spatial positioning
+  coordinateSystem:
+    classID: coordinate-sys--ellipsoidal
+    itemID: 18688363-1f4e-4085-85c3-f4381df1db1d
+  baseCRS: null
+  operation: null
+  extentRef: bb9ee4de-b7fd-4ac5-853b-e4f5f0dc76b3
+  datum: 5682fc37-1bd3-49fe-b9f8-16eb93d56706
+dateAccepted: '2026-12-18T18:14:18.031Z'
+status: valid

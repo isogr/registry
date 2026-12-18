@@ -1,0 +1,18 @@
+id: 75f3dc31-6ede-469c-854e-8dbdd2c33534
+data:
+  identifier: -1
+  name: North America - Canada, USA - Alaska, CONUS
+  aliases: []
+  informationSources: []
+  remarks: ''
+  extent:
+    name: >-
+      North America - onshore and offshore: Canada. United States (USA) - Alaska
+      and conterminous (contiguous) lower 48 states (CONUS). Extent crosses 180°
+      meridian.
+    s: '23.81'
+    w: '167.65'
+    'n': '86.46'
+    e: '-40.73'
+dateAccepted: '2026-12-18T18:14:18.031Z'
+status: valid
