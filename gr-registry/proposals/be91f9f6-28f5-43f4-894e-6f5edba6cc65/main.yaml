@@ -3,7 +3,7 @@ registerVersion: ''
 id: be91f9f6-28f5-43f4-894e-6f5edba6cc65
 timeStarted: '2026-12-18T18:14:18.031Z'
 timeEdited: '2026-12-18T18:14:18.031Z'
-state: proposed
+state: pending-control-body-review
 justification: >-
   New reference frames for North America and US territories. Submitted by M.
   Craymer, Canadian Geodetic Survey & Michael Dennis, U.S. National Geodetic
@@ -81,3 +81,19 @@ pastTransitions:
         New reference frames for North America and US territories. Submitted by
         M. Craymer, Canadian Geodetic Survey & Michael Dennis, U.S. National
         Geodetic Survey.
+  - label: Submit for control body review
+    timestamp: 2026-12-18T18:18:24.425Z
+    fromState: proposed
+    toState: pending-control-body-review
+    stakeholder:
+      roles:
+        - owner
+        - manager
+      name: Michael Craymer
+      gitServerUsername: maccraymer
+      contacts:
+        - label: email
+          value: paneron@craymer.com
+    input:
+      registerManagerNotes: Accepted for Control Body review.
+registerManagerNotes: Accepted for Control Body review.
