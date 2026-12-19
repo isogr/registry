@@ -1,0 +1,44 @@
+id: 279affa3-3f7c-49f8-b944-3d69b0daef3c
+data:
+  identifier: 1464
+  name: Cape Datum
+  aliases:
+    - Cape
+    - Buffelsfontein Datum
+  informationSources:
+    - title: The African Arc of the 30th Meridian
+      publicationDate: '1997'
+      revisionDate: ''
+      edition: ''
+      author: T. Zakiewicz
+      seriesName: South African Journal of Surveying and Mapping
+      seriesIssueID: Volume 2
+      seriesPage: 65-82
+      otherDetails: ''
+      uri: ''
+      publisher: South African Photogrammetry and Geo-information Society
+    - title: Standard for the National Control Survey System
+      publicationDate: ''
+      revisionDate: '2020-03-26'
+      edition: '4'
+      author: 'Chief Directorate: National Geospatial Information (CDNGI)'
+      seriesName: ''
+      seriesIssueID: ''
+      seriesPage: ''
+      otherDetails: Internal document
+      uri: ''
+      publisher: >-
+        Department of Rural Development and Land Reform,  Republic of South
+        Africa
+  remarks: Replaced by the Hartebeesthoek94 datum in South Africa on 1999-01-01.
+  scope: Spatial referencing
+  originDescription: >-
+    Horizontal datum with fundamental point at Buffelsfontein (latitude:
+    33°59'32.000"S, longitude: 25°30'44.622"E of Greenwich).
+  releaseDate: '1907'
+  extentRef: 06bf798a-6016-435f-8d49-f2b742c255cb
+  coordinateReferenceEpoch: null
+  ellipsoid: f891f049-9016-4f41-a465-9b3520cf8f77
+  primeMeridian: cbc22008-33fd-4e8e-9663-a36306adf105
+status: valid
+dateAccepted: 2026-12-19T04:41:42.253Z

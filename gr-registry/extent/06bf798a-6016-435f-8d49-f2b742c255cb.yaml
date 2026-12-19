@@ -1,0 +1,15 @@
+id: 06bf798a-6016-435f-8d49-f2b742c255cb
+data:
+  identifier: 1435
+  name: South Africa - mainland
+  aliases: []
+  informationSources: []
+  remarks: ''
+  extent:
+    name: South Africa - mainland
+    s: '-34.88'
+    w: '16.45'
+    'n': '-22.13'
+    e: '32.95'
+status: valid
+dateAccepted: 2026-12-19T04:41:42.253Z

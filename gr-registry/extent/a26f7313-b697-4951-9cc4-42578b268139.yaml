@@ -1,0 +1,15 @@
+id: a26f7313-b697-4951-9cc4-42578b268139
+data:
+  identifier: 1441
+  name: South Africa - 26°E to 28°E
+  aliases: []
+  informationSources: []
+  remarks: ''
+  extent:
+    name: South Africa - onshore - 26°E to 28°E
+    s: '-34'
+    w: '26'
+    'n': '-22.75'
+    e: '28'
+status: valid
+dateAccepted: 2026-12-19T04:41:42.253Z

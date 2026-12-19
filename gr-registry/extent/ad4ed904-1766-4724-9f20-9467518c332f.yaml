@@ -1,0 +1,15 @@
+id: ad4ed904-1766-4724-9f20-9467518c332f
+data:
+  identifier: 1436
+  name: South Africa - west of 18°E
+  aliases: []
+  informationSources: []
+  remarks: ''
+  extent:
+    name: South Africa - onshore - 16°E to 18°E
+    s: '-33.5'
+    w: '16'
+    'n': '-28'
+    e: '18'
+status: valid
+dateAccepted: 2026-12-19T04:41:42.253Z

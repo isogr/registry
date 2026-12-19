@@ -1,0 +1,57 @@
+id: 18db5d21-4d8b-4073-97de-150721a7da9a
+data:
+  identifier: 1473
+  name: Cape / TM Lo27E
+  aliases:
+    - Cape Datum
+    - Buffelsfontein Datum
+  informationSources:
+    - title: Tables for the Gauss Conform Projection Clarke 1880 Spheroid
+      publicationDate: 1943-4
+      revisionDate: ''
+      edition: ''
+      author: D.R. Hendrikz, O. Schreiber
+      seriesName: ''
+      seriesIssueID: ''
+      seriesPage: ''
+      otherDetails: ''
+      uri: ''
+      publisher: Union of South Africa Government Printer
+    - title: The African Arc of the 30th Meridian
+      publicationDate: '1997'
+      revisionDate: ''
+      edition: ''
+      author: T. Zakiewicz
+      seriesName: South African Journal of Surveying and Mapping
+      seriesIssueID: Volume 2
+      seriesPage: 65-82
+      otherDetails: ''
+      uri: ''
+      publisher: South African Photogrammetry and Geo-information Society
+    - title: Standard for the National Control Survey System
+      publicationDate: ''
+      revisionDate: '2020-03-26'
+      edition: '4'
+      author: 'Chief Directorate: National Geospatial Information (CDNGI)'
+      seriesName: ''
+      seriesIssueID: ''
+      seriesPage: ''
+      otherDetails: Internal document
+      uri: ''
+      publisher: >-
+        Department of Rural Development and Land Reform,  Republic of South
+        Africa
+  remarks: ''
+  scope: Spatial referencing
+  coordinateSystem:
+    classID: coordinate-sys--cartesian
+    itemID: 61ae2519-dbfa-46c8-b0dc-5ad3bab166ea
+  baseCRS:
+    classID: crs--geodetic
+    itemID: 4ab7dcfc-50bb-41c2-b31b-9d6526884960
+  operation:
+    classID: coordinate-ops--conversion
+    itemID: 69d1f294-33a1-4dd9-ab76-a89cd159e3a3
+  extentRef: a26f7313-b697-4951-9cc4-42578b268139
+status: valid
+dateAccepted: 2026-12-19T04:41:42.253Z

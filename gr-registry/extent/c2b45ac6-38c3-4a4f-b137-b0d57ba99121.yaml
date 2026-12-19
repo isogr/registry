@@ -1,0 +1,15 @@
+id: c2b45ac6-38c3-4a4f-b137-b0d57ba99121
+data:
+  identifier: 1439
+  name: South Africa - 22°E to 24°E
+  aliases: []
+  informationSources: []
+  remarks: ''
+  extent:
+    name: South Africa - onshore - 22°E to 24°E
+    s: '-34.5'
+    w: '22'
+    'n': '-25.25'
+    e: '24'
+status: valid
+dateAccepted: 2026-12-19T04:41:42.253Z

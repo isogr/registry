@@ -1,0 +1,15 @@
+id: 36282061-2cc7-424f-a292-9acadaf1db2b
+data:
+  identifier: 1437
+  name: South Africa - 18°E to 20°E
+  aliases: []
+  informationSources: []
+  remarks: ''
+  extent:
+    name: South Africa - onshore - 18°E to 20°E
+    s: '-35'
+    w: '18'
+    'n': '-28.5'
+    e: '20'
+status: valid
+dateAccepted: 2026-12-19T04:41:42.253Z
