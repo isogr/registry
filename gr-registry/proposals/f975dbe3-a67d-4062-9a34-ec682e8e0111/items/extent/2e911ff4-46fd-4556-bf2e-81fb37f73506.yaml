@@ -1,0 +1,15 @@
+id: 2e911ff4-46fd-4556-bf2e-81fb37f73506
+data:
+  identifier: -9
+  name: South Africa - 30°E to 32°E
+  aliases: []
+  informationSources: []
+  remarks: ''
+  extent:
+    name: South Africa - onshore - 30°E to 32°E
+    s: '-31.5'
+    w: '30'
+    'n': '-22'
+    e: '32'
+dateAccepted: '2026-12-19T04:33:33.729Z'
+status: valid

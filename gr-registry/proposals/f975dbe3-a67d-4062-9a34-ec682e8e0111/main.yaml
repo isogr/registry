@@ -1,0 +1,118 @@
+submittingStakeholderGitServerUsername: maccraymer
+registerVersion: ''
+id: f975dbe3-a67d-4062-9a34-ec682e8e0111
+timeStarted: '2026-12-19T04:33:33.729Z'
+timeEdited: '2026-12-19T04:33:33.729Z'
+state: draft
+justification: imported from converter
+items:
+  /extent/06bf798a-6016-435f-8d49-f2b742c255cb.yaml:
+    type: addition
+  /extent/ad4ed904-1766-4724-9f20-9467518c332f.yaml:
+    type: addition
+  /extent/36282061-2cc7-424f-a292-9acadaf1db2b.yaml:
+    type: addition
+  /extent/5e31820b-25ea-43fa-be47-83b6ef0eeb2e.yaml:
+    type: addition
+  /extent/c2b45ac6-38c3-4a4f-b137-b0d57ba99121.yaml:
+    type: addition
+  /extent/ea32a691-cc9c-4ef0-ae73-569c092b7655.yaml:
+    type: addition
+  /extent/a26f7313-b697-4951-9cc4-42578b268139.yaml:
+    type: addition
+  /extent/27afb2c8-fa5f-487c-a770-6b6d40de7c42.yaml:
+    type: addition
+  /extent/2e911ff4-46fd-4556-bf2e-81fb37f73506.yaml:
+    type: addition
+  /extent/d82f7697-ce54-40d8-89f0-3265089cac9a.yaml:
+    type: addition
+  /extent/50c6c70b-f7e1-4fda-8444-79b78322bbd6.yaml:
+    type: addition
+  /ellipsoid/f891f049-9016-4f41-a465-9b3520cf8f77.yaml:
+    type: addition
+  /coordinate-sys-axis/be00b9e5-4134-442d-8ec2-4b88ffc33b11.yaml:
+    type: addition
+  /coordinate-sys-axis/50b52702-e3d3-4e87-93c4-bf81e0371422.yaml:
+    type: addition
+  /coordinate-sys--cartesian/61ae2519-dbfa-46c8-b0dc-5ad3bab166ea.yaml:
+    type: addition
+  /coordinate-op-parameter/68166393-3dbb-4af0-a935-502c90d2bc7e.yaml:
+    type: addition
+  /coordinate-op-parameter/a774f039-73ac-421f-bd1f-ff90240e5383.yaml:
+    type: addition
+  /coordinate-op-method/8b5cb0da-f832-4084-9778-21eb9611cdc5.yaml:
+    type: addition
+  /coordinate-op-method/a1ea6ccd-d6ca-4c7e-9b2c-0f6570822162.yaml:
+    type: addition
+  /coordinate-op-method/cecf4cd2-addd-4a6b-9cdf-f7680d6d6463.yaml:
+    type: addition
+  /coordinate-ops--conversion/02a8e413-6f60-467c-b15c-bd80355fb81c.yaml:
+    type: addition
+  /coordinate-ops--conversion/b271969b-ace7-424e-aa91-4666cdbb31e0.yaml:
+    type: addition
+  /coordinate-ops--conversion/0097913b-afe3-4c41-8e43-329179ed5be5.yaml:
+    type: addition
+  /coordinate-ops--conversion/fbcead8c-8c7a-43ca-a599-5e14d9501850.yaml:
+    type: addition
+  /coordinate-ops--conversion/b3d4eb37-753b-4be6-a1d7-10dfceb0b006.yaml:
+    type: addition
+  /coordinate-ops--conversion/69d1f294-33a1-4dd9-ab76-a89cd159e3a3.yaml:
+    type: addition
+  /coordinate-ops--conversion/e1fd1efb-291f-4625-a9d6-c1f51ebeea76.yaml:
+    type: addition
+  /coordinate-ops--conversion/e1b435bf-d0b5-4c15-b255-327aea25e0e5.yaml:
+    type: addition
+  /coordinate-ops--conversion/e557884c-1188-4c7e-8977-d525adcaded3.yaml:
+    type: addition
+  /datums--geodetic/279affa3-3f7c-49f8-b944-3d69b0daef3c.yaml:
+    type: addition
+  /datums--geodetic/fe6d5812-1502-4618-a743-53b03d403411.yaml:
+    type: addition
+  /datums--vertical/413fd258-3ce7-4c5f-8b6e-b591f2596f7f.yaml:
+    type: addition
+  /crs--geodetic/4ab7dcfc-50bb-41c2-b31b-9d6526884960.yaml:
+    type: addition
+  /crs--projected/c24c5155-47b0-43a4-bfc0-4cd9b258ae26.yaml:
+    type: addition
+  /crs--projected/8df29d57-d41f-4e02-84e0-b7ebfc78ad4a.yaml:
+    type: addition
+  /crs--projected/e9d08167-47f6-4d50-b5ac-0addf557c640.yaml:
+    type: addition
+  /crs--projected/2eeb78a2-eed5-40d1-a4fc-cee52757e888.yaml:
+    type: addition
+  /crs--projected/42ddfdcd-16c1-43a9-93a5-9f236ec02424.yaml:
+    type: addition
+  /crs--projected/18db5d21-4d8b-4073-97de-150721a7da9a.yaml:
+    type: addition
+  /crs--projected/b7f6f40f-5a3a-4aaf-87ed-382c4747e11f.yaml:
+    type: addition
+  /crs--projected/5c451409-8ddb-4204-99b0-919de09db64b.yaml:
+    type: addition
+  /crs--projected/4edc8645-41ba-4d3a-b8d5-d3a5a751e433.yaml:
+    type: addition
+  /crs--vertical/5a35316c-d0b4-4af2-b479-983b29651b67.yaml:
+    type: addition
+  /crs--geodetic/9b640319-6330-4132-ab45-4ede8f225344.yaml:
+    type: addition
+  /crs--projected/b5b7a6ba-5105-43cb-a579-96b287723f90.yaml:
+    type: addition
+  /crs--projected/3daff737-bfe2-445b-b99f-a75e1eb85d38.yaml:
+    type: addition
+  /crs--projected/e9c4690f-b493-48f4-a10e-57ccb9ca23b4.yaml:
+    type: addition
+  /crs--projected/c44ffa36-dcaf-4cdc-ad23-652cd0ac5afa.yaml:
+    type: addition
+  /crs--projected/c49cd645-e6fa-4c9d-a6c7-4ae0fdd0071a.yaml:
+    type: addition
+  /crs--projected/a1218718-a4b3-4169-b87a-987a30dd3331.yaml:
+    type: addition
+  /crs--projected/483078d8-a53b-4838-b133-42b1a5727046.yaml:
+    type: addition
+  /crs--projected/931803bc-42f0-4699-ab09-6d0438e4fa0b.yaml:
+    type: addition
+  /crs--projected/fcb7b0b1-15c0-4bdd-8889-086dee0c98c8.yaml:
+    type: addition
+  /coordinate-ops--transformation/275d04ce-4dc5-49cd-ae29-a162996a7f06.yaml:
+    type: addition
+  /coordinate-ops--transformation/01a0d21a-b6f9-4688-9586-e90ad0cb3da9.yaml:
+    type: addition

@@ -1,0 +1,29 @@
+id: 8b5cb0da-f832-4084-9778-21eb9611cdc5
+data:
+  identifier: -18
+  name: Transverse Mercator Projection (South Orientated)
+  aliases: []
+  informationSources: []
+  remarks: Version of standard Transverse Mercator Projection used in southern Africa.
+  parameters:
+    - 1842c20c-c724-46b5-93db-75994aec4536
+    - f9e5b20f-dbd4-402e-a35c-dd26b0c58c6b
+    - bc5a79ba-6a41-4250-adc8-408b370ac9b6
+    - 68166393-3dbb-4af0-a935-502c90d2bc7e
+    - a774f039-73ac-421f-bd1f-ff90240e5383
+  formulaCitation:
+    title: >-
+      EPSG Guidance Note 7-2: Coordinate conversions and transformations
+      including formulas
+    publicationDate: ''
+    revisionDate: 2026-07
+    edition: ''
+    author: International Association of Oil and Gas Producers (IOGP)
+    seriesName: IOGP Report
+    seriesIssueID: 373-07-2
+    seriesPage: ''
+    otherDetails: Version 74
+    uri: https://epsg.org/guidance-notes.html (accessed 2026-04-23)
+    publisher: International Association of Oil and Gas Producers (IOGP)
+dateAccepted: '2026-12-19T04:33:33.729Z'
+status: valid
