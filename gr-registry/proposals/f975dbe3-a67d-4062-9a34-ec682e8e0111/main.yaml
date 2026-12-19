@@ -3,8 +3,12 @@ registerVersion: ''
 id: f975dbe3-a67d-4062-9a34-ec682e8e0111
 timeStarted: '2026-12-19T04:33:33.729Z'
 timeEdited: '2026-12-19T04:33:33.729Z'
-state: draft
-justification: imported from converter
+state: proposed
+justification: >-
+  South African datums, CRSs & transformations. Submitted by Patrick Vorster,
+  Chief Directorate: National Geospatial Information, National Geomatics
+  Management Services, Department of Land Reform and Rural Development, South
+  Africa.
 items:
   /extent/06bf798a-6016-435f-8d49-f2b742c255cb.yaml:
     type: addition
@@ -116,3 +120,24 @@ items:
     type: addition
   /coordinate-ops--transformation/01a0d21a-b6f9-4688-9586-e90ad0cb3da9.yaml:
     type: addition
+timeProposed: 2026-12-19T04:36:47.046Z
+pastTransitions:
+  - label: Propose
+    timestamp: 2026-12-19T04:36:47.046Z
+    fromState: draft
+    toState: proposed
+    stakeholder:
+      roles:
+        - owner
+        - manager
+      name: Michael Craymer
+      gitServerUsername: maccraymer
+      contacts:
+        - label: email
+          value: paneron@craymer.com
+    input:
+      justification: >-
+        South African datums, CRSs & transformations. Submitted by Patrick
+        Vorster, Chief Directorate: National Geospatial Information, National
+        Geomatics Management Services, Department of Land Reform and Rural
+        Development, South Africa.
